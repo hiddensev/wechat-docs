@@ -1,0 +1,9 @@
+---
+source: https://developers.weixin.qq.com/miniprogram/dev/server/API/soter/
+title: "# 生物认证 接口列表"
+---
+# [#](#生物认证-接口列表) 生物认证 接口列表
+
+| 接口名称 | 请求路径 | 描述 |
+| --- | --- | --- |
+| [生物认证秘钥签名验证](https://developers.weixin.qq.com/miniprogram/dev/server/API/soter/api_verifysignature) | /cgi-bin/soter/verify\_signature | 该接口用于SOTER 生物认证秘钥签名验证 |

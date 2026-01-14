@@ -1,0 +1,37 @@
+---
+source: https://developers.weixin.qq.com/miniprogram/dev/api/device/nfc/NfcV.html
+title: "# NfcV"
+---
+# [#](#NfcV) NfcV
+
+> 基础库 2.11.2 开始支持，低版本需做[兼容处理](https://developers.weixin.qq.com/miniprogram/dev/framework/compatibility.html)。
+
+> 相关文档: [近场通信 (NFC)](https://developers.weixin.qq.com/miniprogram/dev/framework/device/nfc.html)
+
+NfcV 标签
+
+## [#](#方法) 方法
+
+### [#](#NfcV-connect) [NfcV.connect()](https://developers.weixin.qq.com/miniprogram/dev/api/device/nfc/NfcV.connect.html)
+
+连接 NFC 标签
+
+### [#](#NfcV-close) [NfcV.close()](https://developers.weixin.qq.com/miniprogram/dev/api/device/nfc/NfcV.close.html)
+
+断开连接
+
+### [#](#NfcV-setTimeout-Object-object) [NfcV.setTimeout(Object object)](https://developers.weixin.qq.com/miniprogram/dev/api/device/nfc/NfcV.setTimeout.html)
+
+设置超时时间
+
+### [#](#NfcV-isConnected) [NfcV.isConnected()](https://developers.weixin.qq.com/miniprogram/dev/api/device/nfc/NfcV.isConnected.html)
+
+检查是否已连接
+
+### [#](#NfcV-getMaxTransceiveLength) [NfcV.getMaxTransceiveLength()](https://developers.weixin.qq.com/miniprogram/dev/api/device/nfc/NfcV.getMaxTransceiveLength.html)
+
+获取最大传输长度
+
+### [#](#NfcV-transceive-Object-object) [NfcV.transceive(Object object)](https://developers.weixin.qq.com/miniprogram/dev/api/device/nfc/NfcV.transceive.html)
+
+发送数据

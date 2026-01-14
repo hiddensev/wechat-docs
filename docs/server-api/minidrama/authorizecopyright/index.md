@@ -1,0 +1,12 @@
+---
+source: https://developers.weixin.qq.com/miniprogram/dev/server/API/minidrama/authorizecopyright/
+title: "# 短剧媒资管理-版权授权 接口列表"
+---
+# [#](#短剧媒资管理-版权授权-接口列表) 短剧媒资管理-版权授权 接口列表
+
+| 接口名称 | 请求路径 | 描述 |
+| --- | --- | --- |
+| [增加版权授权](https://developers.weixin.qq.com/miniprogram/dev/server/API/minidrama/authorizecopyright/api_authorizecopyright) | /wxa/sec/vod/authorizecopyright | 该接口用于授权受版权保护的剧目 |
+| [解除版权授权](https://developers.weixin.qq.com/miniprogram/dev/server/API/minidrama/authorizecopyright/api_deauthorizecopyright) | /wxa/sec/vod/deauthorizecopyright | 该接口用于解除受版权保护的剧目的授权 |
+| [查询版权授权信息](https://developers.weixin.qq.com/miniprogram/dev/server/API/minidrama/authorizecopyright/api_getcopyrightauthorizationlist) | /wxa/sec/vod/getcopyrightauthorizationlist | 该接口用于授权方查询版权授权信息 |
+| [查询被版权授权信息](https://developers.weixin.qq.com/miniprogram/dev/server/API/minidrama/authorizecopyright/api_getcopyrightauthorizedlist) | /wxa/sec/vod/getcopyrightauthorizedlist | 该接口用于被授权方查询自己被版权授权的信息 |

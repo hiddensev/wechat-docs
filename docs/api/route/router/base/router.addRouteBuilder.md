@@ -1,0 +1,53 @@
+---
+source: https://developers.weixin.qq.com/miniprogram/dev/api/route/router/base/router.addRouteBuilder.html
+title: "# router.addRouteBuilder(string routeType, function routeBuilder)"
+---
+# [#](#router-addRouteBuilder-string-routeType-function-routeBuilder) router.addRouteBuilder(string routeType, function routeBuilder)
+
+> **小程序插件**：不支持
+
+> 相关文档: [自定义路由](https://developers.weixin.qq.com/miniprogram/dev/framework/runtime/skyline/custom-route.html)
+
+## [#](#功能描述) 功能描述
+
+添加自定义路由配置
+
+## [#](#参数) 参数
+
+### [#](#string-routeType) string routeType
+
+路由类型
+
+### [#](#function-routeBuilder) function routeBuilder
+
+[路由动画定义函数](https://developers.weixin.qq.com/miniprogram/dev/api/route/router/base/\(CustomRouteBuilder\))
+
+## [#](#自定义路由示例) 自定义路由示例
+
+[在开发者工具中预览效果](https://developers.weixin.qq.com/s/y1IbQpmA7wGZ "在开发者工具中预览效果")
+
+```js
+// 定义自定义效果，从右侧推入
+const slideRouteBuilder = (customRouteContext) => {
+  const { primaryAnimation } = customRouteContext
+  const handlePrimaryAnimation = () => {
+    'worklet'
+    const transX = windowWidth * (1 - primaryAnimation.value)
+	   return {
+		   transform: `translateX(${transX}px)`,
+	   }
+  }
+  return {
+    handlePrimaryAnimation
+  }
+}
+
+wx.router.addRouteBuilder('slide', slideRouteBuilder)
+
+// 使用自定义路由
+wx.navigateTo({
+  url: 'xxx',
+  routeType: 'slide'
+})
+
+```

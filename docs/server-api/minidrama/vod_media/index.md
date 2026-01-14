@@ -1,0 +1,12 @@
+---
+source: https://developers.weixin.qq.com/miniprogram/dev/server/API/minidrama/vod_media/
+title: "# 短剧媒资管理-媒资管理 接口列表"
+---
+# [#](#短剧媒资管理-媒资管理-接口列表) 短剧媒资管理-媒资管理 接口列表
+
+| 接口名称 | 请求路径 | 描述 |
+| --- | --- | --- |
+| [获取媒资列表](https://developers.weixin.qq.com/miniprogram/dev/server/API/minidrama/vod_media/api_listmedia) | /wxa/sec/vod/listmedia | 该接口用于获取已上传到平台的媒资列表 |
+| [获取媒资详细信息](https://developers.weixin.qq.com/miniprogram/dev/server/API/minidrama/vod_media/api_getmedia) | /wxa/sec/vod/getmedia | 该接口用于获取已上传到平台的指定媒资信息，用于开发者后台管理使用 |
+| [获取媒资播放链接](https://developers.weixin.qq.com/miniprogram/dev/server/API/minidrama/vod_media/api_getmedialink) | /wxa/sec/vod/getmedialink | 该接口用于获取视频临时播放链接，用于给用户的播放使用 |
+| [删除媒资](https://developers.weixin.qq.com/miniprogram/dev/server/API/minidrama/vod_media/api_deletemedia) | /wxa/sec/vod/deletemedia | 该接口用于删除指定媒资 |

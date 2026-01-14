@@ -1,0 +1,11 @@
+---
+source: https://developers.weixin.qq.com/miniprogram/dev/server/API/mp-message-management/updatable-message/
+title: "# 消息相关-动态消息 接口列表"
+---
+# [#](#消息相关-动态消息-接口列表) 消息相关-动态消息 接口列表
+
+| 接口名称 | 请求路径 | 描述 |
+| --- | --- | --- |
+| [创建activity\_id](https://developers.weixin.qq.com/miniprogram/dev/server/API/mp-message-management/updatable-message/api_createactivityid) | /cgi-bin/message/wxopen/activityid/create | 该接口用于创建被分享动态消息或私密消息的 activity\_id |
+| [修改动态消息](https://developers.weixin.qq.com/miniprogram/dev/server/API/mp-message-management/updatable-message/api_setupdatablemsg) | /cgi-bin/message/wxopen/updatablemsg/send | 该接口用于修改被分享的动态消息 |
+| [修改小程序聊天工具的动态卡片消息](https://developers.weixin.qq.com/miniprogram/dev/server/API/mp-message-management/updatable-message/api_setchattoolmsg) | /cgi-bin/message/wxopen/chattoolmsg/send | 该接口用于修改被分享的小程序聊天工具的动态卡片消息 |

@@ -1,0 +1,10 @@
+---
+source: https://developers.weixin.qq.com/miniprogram/dev/server/API/livebroadcast/subscribe-management/
+title: "# 小程序直播-长期订阅 接口列表"
+---
+# [#](#小程序直播-长期订阅-接口列表) 小程序直播-长期订阅 接口列表
+
+| 接口名称 | 请求路径 | 描述 |
+| --- | --- | --- |
+| [发送直播开始事件](https://developers.weixin.qq.com/miniprogram/dev/server/API/livebroadcast/subscribe-management/api_pushmessage) | /wxa/business/push\_message | 该接口用于向长期订阅用户群发直播间开始事件 |
+| [获取长期订阅用户](https://developers.weixin.qq.com/miniprogram/dev/server/API/livebroadcast/subscribe-management/api_getfollowers) | /wxa/business/get\_wxa\_followers | 该接口用于获取长期订阅用户列表 |

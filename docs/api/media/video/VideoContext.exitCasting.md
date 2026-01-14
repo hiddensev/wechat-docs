@@ -1,0 +1,15 @@
+---
+source: https://developers.weixin.qq.com/miniprogram/dev/api/media/video/VideoContext.exitCasting.html
+title: "# VideoContext.exitCasting()"
+---
+# [#](#VideoContext-exitCasting) VideoContext.exitCasting()
+
+> 基础库 2.32.0 开始支持，低版本需做[兼容处理](https://developers.weixin.qq.com/miniprogram/dev/framework/compatibility.html)。
+
+> **小程序插件**：支持
+
+> 相关文档: [video 组件](https://developers.weixin.qq.com/miniprogram/dev/component/video.html)
+
+## [#](#功能描述) 功能描述
+
+退出投屏。仅支持在 tap 事件回调内调用。

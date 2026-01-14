@@ -1,0 +1,11 @@
+---
+source: https://developers.weixin.qq.com/miniprogram/dev/reference/
+title: "# 小程序框架参考文档"
+---
+# [#](#小程序框架参考文档) 小程序框架参考文档
+
+本章为小程序框架配置、框架接口、WXML 和 WXS 等的参考文档，关于组件和 API 的详细参考文档请参见：
+
+-   [小程序组件参考文档](https://developers.weixin.qq.com/miniprogram/dev/component/)
+-   [小程序 API 参考文档](https://developers.weixin.qq.com/miniprogram/dev/api/)
+-   [小程序服务端 API 参考文档](https://developers.weixin.qq.com/miniprogram/dev/api-backend/)
